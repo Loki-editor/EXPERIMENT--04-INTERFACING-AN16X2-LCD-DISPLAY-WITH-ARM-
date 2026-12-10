@@ -414,13 +414,15 @@ void assert_failed(uint8_t *file, uint32_t line)
 ```
 
 ## Output screen shots of proteus  :
- <img width="1632" height="963" alt="Proteus LCD and STM32 Wiring Display" src="https://github.com/user-attachments/assets/ba7ef8f7-0ed2-4581-bb71-b1f1c7723493" />
+ <img width="1634" height="962" alt="img 1" src="https://github.com/user-attachments/assets/ae0f1a32-9e87-48fe-83b6-b2c57ecfa47b" />
+
 
 
  
  ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
  
-<img width="1374" height="1145" alt="Monochrome LCD Microcontroller Schematic" src="https://github.com/user-attachments/assets/64d1e2b4-d5a2-4a26-b4be-d28d241c0260" />
+<img width="1374" height="1145" alt="img 2" src="https://github.com/user-attachments/assets/f9152068-12e9-4022-9158-d7b0a4a3dd45" />
+
 
 
  
